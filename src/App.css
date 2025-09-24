@@ -1,0 +1,147 @@
+/* Body & Page */
+body {
+  font-family: 'Oswald', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* App Container */
+#root {
+  width: 400px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Form */
+form {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* Text Input */
+input[type=text],
+form input[type=email],
+form input[type=password] {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+/* Submit & Buttons */
+input[type=submit], button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #222;
+  color: #fff;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+input[type=submit]:hover, button:hover {
+  background-color: #555;
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f9;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #222;
+}
+
+/* Edit/Delete Icons */
+span.edit, span.delete {
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 20px;
+  transition: transform 0.2s, color 0.2s;
+}
+
+span.edit:hover {
+  color: #007bff;
+  transform: scale(1.2);
+}
+
+span.delete:hover {
+  color: #ff4d4d;
+  transform: scale(1.2);
+}
+
+/* Welcome & Logout */
+p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+/* Login Form */
+form.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+form.login-form input,
+form.login-form button {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+form.login-form button {
+  background-color: #222;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+form.login-form button:hover {
+  background-color: #555;
+}
